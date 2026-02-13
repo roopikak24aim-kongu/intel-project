@@ -1,0 +1,14 @@
+{
+  "vendors": [
+    { "name": "Luxe Floral", "type": "Flowers", "price": "$$$", "rating": 4.8 },
+    { "name": "SoundWave DJ", "type": "Music", "price": "$$", "rating": 4.7 },
+    { "name": "Gourmet Bites", "type": "Catering", "price": "$$$", "rating": 4.9 },
+    { "name": "The Grand Hall", "type": "Venue", "price": "$$$$", "rating": 5.0 },
+    { "name": "SnapShot Studio", "type": "Photography", "price": "$$", "rating": 4.6 }
+  ],
+  "templates": [
+    { "name": "Corporate Gala", "duration": "6 hours", "capacity": 200, "essentials": ["Stage", "Audio/Visual", "Valet"] },
+    { "name": "Fairytale Wedding", "duration": "8 hours", "capacity": 150, "essentials": ["Bridal Suite", "Dance Floor", "Open Bar"] },
+    { "name": "Tech Meetup", "duration": "3 hours", "capacity": 50, "essentials": ["Projector", "Wi-Fi", "Coffee Station"] }
+  ]
+}
